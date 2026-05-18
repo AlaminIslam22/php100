@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pineapple Bill</title>
+</head>
+<body>
+
+<form action="process.php" method="post">
+
+    Enter the number of pineapples:
+    <input type="number" name="inputNumber" required>
+    <br><br>
+
+    
+    <input type="radio" name="hd" value="yes" required> Yes
+    <input type="radio" name="hd" value="no"> No
+    <br><br>
+
+ 
+    <select name="address" required>
+        <option value="">Select Address</option>
+        <option value="dhk">Dhaka</option>
+        <option value="ctg">Chittagong</option>
+    </select>
+    <br><br>
+
+  
+    <input type="number" name="tip" required>
+    <br><br>
+
+    <button type="submit">Generate Bill</button>
+
+</form>
+
+</body>
+</html>
